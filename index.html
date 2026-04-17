@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Wordly Dictionary</h1>
+        <p class="tagline">Search any word and discover its meaning instantly</p>
+    </header>
+
+    <main>
+        <!-- Search Section -->
+        <section>
+            <h2>Search for a Word</h2>
+            <form id="searchForm">
+                <input type="text" id="wordInput" placeholder="Enter a word">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <!-- Error Message -->
+        <p id="error"></p>
+
+        <!-- Results Section -->
+        <section id="result">
+            <h2 id="word"></h2>
+            <p id="phonetic"></p>
+            <p id="definition"></p>
+            <p id="example"></p>
+            <p id="synonyms"></p>
+            <audio id="audio" controls></audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Wordly App</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

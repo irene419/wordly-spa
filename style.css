@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+}
+
+/* Header */
+header {
+    background-color: slateblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Tagline */
+.tagline {
+    margin-top: 5px;
+    font-size: 14px;
+    color: whitesmoke;
+}
+
+/* Main */
+main {
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+/* Form */
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 70%;
+    border: 1px solid thistle;
+}
+
+button {
+    padding: 8px;
+    background-color: hotpink;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background-color: royalblue;
+}
+
+/* Error */
+#error {
+    color: crimson;
+}
+
+/* Result */
+#result {
+    background-color: white;
+    padding: 15px;
+    margin-top: 10px;
+    border: 1px solid slateblue;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: dimgray;
+}
