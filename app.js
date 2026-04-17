@@ -88,7 +88,7 @@ async function handleSearch(e) {
         }
 
     } catch (error) {
-        // Better error messages
+        // Error messages
         if (error.message === "Word not found") {
             errorEl.textContent = "Word not found";
         } else {
