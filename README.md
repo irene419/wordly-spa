@@ -35,8 +35,7 @@ It uses a public dictionary API to fetch data and display results dynamically wi
 ---
 
 ## Live Demo
-wordly-r7skqvtzy-irene419s-projects.vercel.app
-
+wordly-hecd4uiod-irene419s-projects.vercel.app
 ---
 
 ## Testing
